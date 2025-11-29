@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --np-yellow: #ffd400;
+  --np-red: #e1251b;
+  --np-black: #1a1a1a;
+  --np-gray: #f6f6f6;
+}
+
+body {
+  @apply bg-np-gray text-np-black;
+}
+
+.np-panel {
+  @apply bg-np-black text-white rounded-xl shadow-lg;
+}
+
+.np-button-primary {
+  @apply bg-np-red text-white font-semibold px-6 py-3 rounded-full hover:bg-red-600 transition;
+}
+
+.np-chip {
+  @apply inline-flex items-center rounded-full bg-np-gray px-3 py-1 text-xs font-medium text-np-black;
+}
+
+

@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+pydantic
+pydantic-settings
+chromadb
+langchain
+langchain-community
+langchain-openai
+openai
+Pillow
+numpy
+
+
